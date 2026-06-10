@@ -14,3 +14,9 @@
 - Schedule quarterly business reviews.
 - Track performance metrics and SLAs.
 - Maintain a log of issues and resolutions.
+
+## Renewal and Offboarding
+- Review vendors 60-90 days before renewal.
+- Confirm usage, owner satisfaction, SLA history, and current pricing.
+- Document renewal, renegotiation, replacement, or cancellation decisions.
+- For offboarding, remove access, export required data, notify stakeholders, and archive final contract notes.
